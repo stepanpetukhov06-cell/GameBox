@@ -1,0 +1,11 @@
+{
+  "name": "gamebox",
+  "version": "1.0.0",
+  "description": "Учебный интернет-магазин настольных игр",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "engines": { "node": ">=22.13.0" }
+}
